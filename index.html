@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ST Tournament Club</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #2c003e 0%, #0f081d 100%);
+            color: #fff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px 20px;
+            text-align: center;
+            max-width: 450px;
+            width: 100%;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(10px);
+        }
+
+        .logo-area {
+            margin-bottom: 30px;
+        }
+
+        .logo-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid #ff007f;
+            box-shadow: 0 0 20px #ff007f;
+            object-fit: cover;
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+            color: #fff;
+            text-shadow: 0 0 10px rgba(255,255,255,0.3);
+        }
+
+        .highlight-text {
+            font-size: 24px;
+            color: #00ffcc;
+            margin: 15px 0;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 16px;
+            color: #ccc;
+            margin-bottom: 35px;
+            line-height: 1.6;
+        }
+
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 10px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-telegram {
+            background: #0088cc;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(0, 136, 204, 0.4);
+        }
+
+        .btn-telegram:hover {
+            background: #00a2f3;
+            transform: translateY(-2px);
+        }
+
+        .btn-download {
+            background: #ff007f;
+            color: #fff;
+            box-shadow: 0 4px 15px rgba(255, 0, 127, 0.4);
+        }
+
+        .btn-download:hover {
+            background: #ff3399;
+            transform: translateY(-2px);
+        }
+
+        .btn svg {
+            width: 22px;
+            height: 22px;
+            fill: currentColor;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="logo-area">
+            <img src="1000034213.png" alt="ST Tournament Club Logo" class="logo-img">
+        </div>
+
+        <h1>আপনি কি একজন eSports প্লেয়ার?</h1>
+        <div class="highlight-text">ST Tournament Club</div>
+        <p>গেম খেলে আপনি জিতে নিতে পারেন প্রতিদিন ১০০০-২০০০ টাকা পর্যন্ত রিওয়ার্ড!</p>
+
+        <div class="btn-container">
+            <a href="https://t.me/ST_Club_FF" target="_blank" class="btn btn-telegram">
+                <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-1-.65-.35-1 .22-1.62.15-.15 2.7-2.46 2.75-2.67.01-.03.01-.14-.06-.2-.07-.06-.17-.04-.25-.02-.11.02-1.83 1.16-5.16 3.41-.49.33-.93.5-1.33.49-.44-.01-1.29-.25-1.92-.45-.77-.25-1.39-.39-1.34-.83.03-.23.35-.46.97-.71 3.82-1.66 6.37-2.75 7.66-3.29 3.64-1.53 4.4-1.8 4.89-1.8.11 0 .35.03.51.16.13.11.17.26.19.37z"/></svg>
+                টেলিগ্রামে জয়েন করুন
+            </a>
+
+            <a href="https://docs.google.com/uc?export=download&id=1PuefM4Fvd8W7DcStE9ejrLTcVia-9WZq" download class="btn btn-download" onclick="return confirmDownload()">
+                <svg viewBox="0 0 24 24"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+                অ্যাপটি ডাউনলোড করুন
+            </a>
+        </div>
+    </div>
+
+    <script>
+        function confirmDownload() {
+            return confirm("আপনি কি নিশ্চিতভাবে 'ST Tournament Club' অ্যাপটি ডাউনলোড করতে চান?");
+        }
+    </script>
+
+</body>
+</html>
